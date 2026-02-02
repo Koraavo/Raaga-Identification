@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Raaga Recognition System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🎵 Raaga Recognition System</h1>
+            <p>Real-time Indian Classical Music Raaga Identification</p>
+        </header>
+
+        <main>
+            <section class="control-panel">
+                <button id="startBtn" class="btn btn-primary">Start Recording</button>
+                <button id="stopBtn" class="btn btn-secondary" disabled>Stop Recording</button>
+            </section>
+
+            <section class="visualization">
+                <div class="pitch-display">
+                    <h2>Detected Pitch</h2>
+                    <div id="pitchValue">--</div>
+                    <div id="noteValue">--</div>
+                </div>
+
+                <div class="raaga-display">
+                    <h2>Identified Raaga</h2>
+                    <div id="raagaName">Listening...</div>
+                    <div id="confidence">Confidence: --%</div>
+                </div>
+            </section>
+
+            <section class="visualization-canvas">
+                <h2>Pitch Contour</h2>
+                <canvas id="pitchCanvas" width="800" height="200"></canvas>
+            </section>
+
+            <section class="features">
+                <h2>Features</h2>
+                <div id="featureDisplay">
+                    <div class="feature-item">
+                        <strong>Tonic (Sa):</strong> <span id="tonicValue">Not detected</span>
+                    </div>
+                    <div class="feature-item">
+                        <strong>Note Sequence:</strong> <span id="noteSequence">--</span>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script type="module" src="main.js"></script>
+</body>
+</html>

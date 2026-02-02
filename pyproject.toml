@@ -1,0 +1,46 @@
+[project]
+name = "raaga-recognition"
+version = "1.0.0"
+description = "Real-time Indian Classical Music Raaga Recognition System"
+requires-python = ">=3.12"
+dependencies = [
+    # Web Framework
+    "flask>=3.0.0",
+    "flask-cors>=4.0.0",
+    
+    # Core Scientific Computing
+    "numpy>=1.26.0,<2.0",
+    "scipy>=1.11.3",
+    
+    # Machine Learning
+    "tensorflow>=2.16.0",
+    "scikit-learn>=1.3.2",
+    
+    # Audio Processing
+    "librosa>=0.10.1",
+    "soundfile>=0.12.1",
+    
+    # Data Processing
+    "pandas>=2.1.1",
+    "tqdm>=4.66.1",
+    "pydub>=0.25.1",
+    "requests>=2.31.0",
+    
+    # Visualization
+    "matplotlib>=3.8.0",
+    "seaborn>=0.13.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0.0",
+    "black>=23.0.0",
+    "ruff>=0.1.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=7.0.0",
+    "black>=23.0.0",
+    "ruff>=0.1.0",
+]

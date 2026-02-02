@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+ENV/
+env/
+
+# Data files
+datasets/saraga/hindustani/
+datasets/saraga/carnatic/
+*.mp3
+*.wav
+*.json
+!pyproject.toml
+!package.json
+!saved_models/label_encoder.json
+
+# Logs
+*.log
+processing*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Model files (too large)
+*.h5
+*.keras
+*.pkl
+
+# Temp files
+*.tmp
+*.bak
