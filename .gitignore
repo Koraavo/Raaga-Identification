@@ -9,15 +9,23 @@ venv/
 ENV/
 env/
 
+# Node modules
+node_modules/
+frontend/node_modules/
+
 # Data files
 datasets/saraga/hindustani/
 datasets/saraga/carnatic/
+datasets/saraga/processed/hindustani_features.json
+mp3/
 *.mp3
 *.wav
 *.json
 !pyproject.toml
 !package.json
+!frontend/package.json
 !saved_models/label_encoder.json
+!datasets/saraga/processed/hindustani_summary.json
 
 # Logs
 *.log
@@ -37,6 +45,13 @@ Thumbs.db
 *.h5
 *.keras
 *.pkl
+saved_models/*.h5
+saved_models/*.keras
+
+# Training outputs
+training_history.png
+training_output.log
+*.png
 
 # Temp files
 *.tmp
