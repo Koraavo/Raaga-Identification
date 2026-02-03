@@ -15,9 +15,11 @@ frontend/node_modules/
 
 # Data files
 datasets/
+!datasets/
+!datasets/saraga/
+!datasets/saraga/processed/
 datasets/saraga/hindustani/
 datasets/saraga/carnatic/
-datasets/saraga/processed/hindustani_features.json
 mp3/
 *.mp3
 *.wav
@@ -27,6 +29,7 @@ mp3/
 !frontend/package.json
 !saved_models/label_encoder.json
 !datasets/saraga/processed/hindustani_summary.json
+!datasets/saraga/processed/hindustani_features.json
 
 # Logs
 *.log
